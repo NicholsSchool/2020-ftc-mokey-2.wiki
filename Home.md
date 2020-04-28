@@ -1,3 +1,4 @@
+[[images/team.png]][[images/skystone.png]]
 ## Welcome to the 2020-ftc-mokey-2 wiki!
 This wiki serves as a guide to the code base for FTC team 12737's robot, Mokey.
 Mokey was our competition robot for the 2020 Skystone season.
