@@ -14,7 +14,7 @@ Version 2 served as a delivery bot for the Saquoit qualifier. We placed 14th at 
   
 [[images/mokey.png]]
 
-## Navigating the wiki
+## Navigating the Wiki
 Use the sidebar to navigate through the different pages.  
   
 [[images/navigation.png]]
