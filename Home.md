@@ -4,7 +4,8 @@ This wiki serves as a guide to the code base for FTC team 12737's robot, Mokey.
 Mokey was our competition robot for the 2020 Skystone season.
 
 ## New to FTC?
-**Please** check out the official FTC Github wiki before continuing here.
+**This wiki assumes you have at least a basic understanding on the FTC control system.**
+If you are new, please check out the official FTC Github wiki before continuing here.
 The wiki for the Skystone season can be found [here.](https://github.com/FIRST-Tech-Challenge/SkyStone/wiki)
 
 ## The 2020 Season
