@@ -1,5 +1,5 @@
 1. [Home](Home)
-2. [Control System Overview](Control-System-Overview)
+2. [Software System Overview](Software-System-Overview)
 3. [Subsystems](Subsystems)
 4. [TeleOp](TeleOp)
 5. [Autonomous](Autonomous)
